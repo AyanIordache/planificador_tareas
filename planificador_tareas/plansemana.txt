@@ -1,0 +1,12 @@
+Prioridad:
+1. Preparar presentación
+2. Ir al gimnasio
+3. Estudiar Python
+
+Plan semanal:
+Lunes: Preparar presentación
+Martes: Ir al gimnasio
+Miércoles: Estudiar Python
+
+Razón:
+La presentación se prioriza porque tiene el deadline más cercano.
